@@ -1,0 +1,1 @@
+I got stuck at the part where I had to ping google so I looked at PF sense and saw that my DNS resolver was on and so I turned that off and Turned on DNS forwarder instead which then let me continue with the lab until I figured out that I was missing a . in an IP address on PF sense itself so I fixed that and finished this lab.
