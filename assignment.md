@@ -1,0 +1,1 @@
+Edit interface config file and change BOOT from DHCP to static then add ipaddr, netmask and DNS1 lines with your desired values, save the file then restart networking with systemctl restart network so the changes can take effect. 
